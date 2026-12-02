@@ -1,0 +1,6 @@
+{
+  "name": "Web2APK Pro",
+  "description": "Native Android WebView project builder, offline snapshot archiver, and package inspector.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

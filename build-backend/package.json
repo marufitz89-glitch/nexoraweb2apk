@@ -1,0 +1,16 @@
+{
+  "name": "web2apk-build-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Isolated authenticated Android APK & AAB build worker for Web2APK Pro",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "adm-zip": "^0.6.1",
+    "express": "^4.21.2",
+    "multer": "^2.5.0"
+  }
+}
